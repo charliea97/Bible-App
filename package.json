@@ -5,21 +5,30 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server/index.js",
-    "backend": "nodemon server/index.js"
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "nodemon server/index.js",
+    "frontend": "npm run dev --prefix client"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "concurrently": "^9.1.2",
     "nodemon": "^3.1.10"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.8.2",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-redux": "^9.2.0",
+    "react-router": "^7.6.0",
+    "react-router-dom": "^7.6.0",
+    "redux-logger": "^3.0.6",
     "sequelize": "^6.37.7"
   }
 }
