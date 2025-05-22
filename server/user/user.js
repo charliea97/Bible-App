@@ -32,6 +32,33 @@ router.put("/:id", async (req, res, next) => {
     } catch(error) {
         next(error);
     }
+});
+
+// ADD verse to your favorites
+router.put("/:id/add", async (req, res, next) => {
+    try {
+        const { verse } = req.body;
+        const user = await User.findOne({
+            where: {
+                id: req.params.id
+            }
+        });
+
+        if (!user) {
+            return res.status(404).send("User not found");
+        }
+
+        if (user.favorites.includes(verse)) {
+            return res.status(409).send("Verse already in favorites list");
+        }
+
+        user.favorites = [...user.favorites, verse];
+        await user.save();
+
+        res.send(user);
+    } catch (error) {
+        next(error);
+    }
 })
 
 // DELETE(remove) verse from users favorites
