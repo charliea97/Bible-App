@@ -10,6 +10,7 @@ app.use(cors());
 
 // use bible
 app.use("/bible", require("./bible"));
+app.use("/user", require("./user"));
 
 app.use(express.static(path.join(__dirname, "public"), {
     setHeaders: (res, filePath) => {

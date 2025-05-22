@@ -21,7 +21,8 @@ const User = db.define("user", {
         defaultValue: "https://static.vecteezy.com/system/resources/thumbnails/030/784/939/small/jesus-christ-opening-the-sky-with-a-blessing-from-god-ai-generative-photo.jpg",
     },
     favorites: {
-        type: Sequelize.ARRAY
+        type: Sequelize.ARRAY(Sequelize.STRING),
+        defaultValue: []
     }
 });
 module.exports = User;
