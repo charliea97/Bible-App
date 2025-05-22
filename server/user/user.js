@@ -34,7 +34,7 @@ router.put("/:id", async (req, res, next) => {
     }
 });
 
-// ADD verse to your favorites
+// ADD verse to your favorites list inside of the profile page
 router.put("/:id/add", async (req, res, next) => {
     try {
         const { verse } = req.body;
