@@ -38,7 +38,7 @@ router.put("/:id", async (req, res, next) => {
 router.put("/:id/add", async (req, res, next) => {
     try {
         const { verse } = req.body;
-        const formattedVerse = `${verse.random_verse.book} ${verse.random_verse.chapter}:${verse.random_verse.verse}`;
+        const formattedVerse = `${verse.random_verse.book} ${verse.random_verse.chapter}:${verse.random_verse.verse} - ${verse.random_verse.text}`;
 
         const user = await User.findOne({
             where: {

@@ -28,8 +28,8 @@ const AppRoutes = () => {
                     <Route path="*" element={<Home />} />
                     <Route path="/" element={<Home />} />
                     <Route path="/home" element={<Home />} />
-                    <Route path="/login" element={<AuthForm name={"login"} displayName="login" />} />
-                    <Route path="/signup" element={<AuthForm name={"signup"} displayName="signup" />} />
+                    <Route path="/login" element={<AuthForm name="login" displayName="Login" />} />
+                    <Route path="/signup" element={<AuthForm name="signup" displayName="Sign Up" />} />
                 </Routes>
             )
             }
