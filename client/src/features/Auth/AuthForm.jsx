@@ -18,7 +18,7 @@ const AuthForm = ( { name }) => {
     return (
         <div className="auth-container">
             <div><Link to={"/home"}>Home</Link></div>
-            <form>
+            <form onSubmit={handleSubmit} name={name}>
                 <h1>Log In</h1>
                 <div className="form-components">
                     <label htmlFor="name">Name: </label>

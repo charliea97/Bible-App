@@ -3,7 +3,7 @@
 const {
     db,
     models: { User }
-} = require(".../server/database");
+} = require("../server/database");
 
 async function seed() {
     await db.sync({ force: true });
@@ -11,7 +11,7 @@ async function seed() {
 
     // create initial user
     const users = await Promise.all([
-        await User.create({
+         User.create({
             name: "Admin",
             password: "123",
         }),

@@ -26,7 +26,7 @@ export const me = createAsyncThunk("auth/me", async (__dirname, thunkAPI) => {
     }
 });
 
-export const authenticate = createAsyncThunk("auth/auth", async ({ name, password, method }) => {
+export const authenticate = createAsyncThunk("auth/auth", async ({ name, password, method }, thunkAPI) => {
     try {
         const response = await axios.post("http://localhost:10000/auth/login", { name, password });
         window.localStorage.setItem(TOKEN, response.data.token);

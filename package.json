@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "seed": "node seed/seed.js",
     "start": "concurrently \"npm run backend\" \"npm run frontend\"",
     "backend": "nodemon server/index.js",
     "frontend": "npm run dev --prefix client"

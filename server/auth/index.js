@@ -2,6 +2,7 @@ const router = require("express").Router();
 const {
     models: { User }
 } = require("../database");
+module.exports = router;
 
 //login
 router.post("/login", async (req, res, next) => {

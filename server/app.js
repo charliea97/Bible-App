@@ -8,7 +8,8 @@ module.exports = app;
 app.use(express.json());
 app.use(cors());
 
-// use bible
+// api
+app.use("/auth", require("./auth"));
 app.use("/bible", require("./bible"));
 app.use("/user", require("./user"));
 

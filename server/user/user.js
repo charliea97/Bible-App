@@ -38,6 +38,8 @@ router.put("/:id", async (req, res, next) => {
 router.put("/:id/add", async (req, res, next) => {
     try {
         const { verse } = req.body;
+        const formattedVerse = `${verse.random_verse.book} ${verse.random_verse.chapter}:${verse.random_verse.verse}`;
+
         const user = await User.findOne({
             where: {
                 id: req.params.id
@@ -48,11 +50,12 @@ router.put("/:id/add", async (req, res, next) => {
             return res.status(404).send("User not found");
         }
 
-        if (user.favorites.includes(verse)) {
+        if (user.favorites.includes(formattedVerse)) {
             return res.status(409).send("Verse already in favorites list");
         }
 
-        user.favorites = [...user.favorites, verse];
+        user.favorites = [...user.favorites, formattedVerse];
+        console.log("favorites before save: ", user.favorites);
         await user.save();
 
         res.send(user);
