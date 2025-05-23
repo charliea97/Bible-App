@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { editSinglePlayer } from "./userSlice";
+import { editSingleUser } from "./userSlice";
 import { Link } from "react-router";
 
 const EditUser = () => {
@@ -14,7 +14,7 @@ const EditUser = () => {
         e.preventDefault();
 
         dispatch(
-            editSinglePlayer({
+            editSingleUser({
                 id: user.id,
                 name: name,
                 password: password,
@@ -30,7 +30,7 @@ const EditUser = () => {
             </header>
             <div className="edit-user-form">
                 <h1>Edit Your Profile</h1>
-                <form onSubmit={() => handleSubmit()}>
+                <form onSubmit={handleSubmit}>
                     <div>
                         <label htmlFor="name">Name: </label>
                         <input name="name" value={name} onChange={(e) => setName(e.target.value)} />

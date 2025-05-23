@@ -4,7 +4,7 @@ import axios from "axios";
 const TOKEN = "token";
 
 // fetch single user
-export const fetchSinglePlayer = createAsyncThunk("/user/fetchOne", async (id) => {
+export const fetchSingleUser = createAsyncThunk("/user/fetchOne", async (id) => {
     try {
         const response = await axios.get(`http://localhost:10000/user/${id}`);
         return response.data;
@@ -14,7 +14,7 @@ export const fetchSinglePlayer = createAsyncThunk("/user/fetchOne", async (id) =
 });
 
 // edit single player
-export const editSinglePlayer = createAsyncThunk("/user/editOne", async ({ id, name, password, photo }) => {
+export const editSingleUser = createAsyncThunk("/user/editOne", async ({ id, name, password, photo }) => {
     const token = window.localStorage.getItem(TOKEN);
     try {
         if (token) {
@@ -32,7 +32,7 @@ export const editSinglePlayer = createAsyncThunk("/user/editOne", async ({ id, n
 
 // Add verse to the favorites list
 export const addVerseToFavorites = createAsyncThunk("/user/addVerse", async ({ id, verse }) => {
-    const token = window.localStorage.getItem(token);
+    const token = window.localStorage.getItem(TOKEN);
     try {
         if (token) {
             const response = await axios.put(`http://localhost:10000/user/${id}/add`, { verse }, {
@@ -49,7 +49,7 @@ export const addVerseToFavorites = createAsyncThunk("/user/addVerse", async ({ i
 
 // Remove verse from favortes list
 export const removeVerseFromFavorites = createAsyncThunk("/user/removeVerse", async ({ id, verse }) => {
-    const token = window.localStorage.getItem(token);
+    const token = window.localStorage.getItem(TOKEN);
     try {
         if (token) {
             const response = await axios.put(`http://localhost:10000/user/${id}/remove`, { verse }, {
@@ -74,10 +74,10 @@ export const userSlice = createSlice({
     },
     reducers: {},
     extraReducers: (builder) => {
-        builder.addCase(fetchSinglePlayer.fulfilled, (state, action) => {
+        builder.addCase(fetchSingleUser.fulfilled, (state, action) => {
             state.user = action.payload;
         });
-        builder.addCase(editSinglePlayer.fulfilled, (state, action) => {
+        builder.addCase(editSingleUser.fulfilled, (state, action) => {
             state.user = action.payload;
         });
         builder.addCase(addVerseToFavorites.fulfilled, (state, action) => {

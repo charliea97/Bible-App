@@ -1,7 +1,7 @@
 const router = require("express").Router();
 module.exports = router;
 
-router.use("/user", require("./user"));
+router.use("/", require("./user"));
 
 // middleware
 router.use((req, res, next) => {

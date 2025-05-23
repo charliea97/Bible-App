@@ -3,6 +3,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { Route, Routes } from "react-router-dom";
 import { me } from "./store";
 import Home from "../features/Home/Home";
+import User from "../features/User/User";
 import AuthForm from "../features/Auth/AuthForm";
 import EditUser from "../features/User/EditProfile";
 
@@ -19,6 +20,7 @@ const AppRoutes = () => {
                     <Route path="*" element={<Home />} />
                     <Route path="/" element={<Home />} />
                     <Route path="/home" element={<Home />} />
+                    <Route path="/user/:id" element={<User />} />
                     <Route path="/user/edit/:id" element={<EditUser />} />
                 </Routes>
             ) : (
@@ -27,6 +29,7 @@ const AppRoutes = () => {
                     <Route path="/" element={<Home />} />
                     <Route path="/home" element={<Home />} />
                     <Route path="/login" element={<AuthForm name={"login"} displayName="login" />} />
+                    <Route path="/signup" element={<AuthForm name={"signup"} displayName="signup" />} />
                 </Routes>
             )
             }
