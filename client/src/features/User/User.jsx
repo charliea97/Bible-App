@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { Link, useParams } from "react-router-dom";
 import { fetchSingleUser, removeVerseFromFavorites } from "./userSlice";
+import EditUser from "./EditProfile";
 
 
 const User = () => {
@@ -19,6 +20,7 @@ const User = () => {
     return (
         <div className="user-container">
             <Link to={"/home"}>Home</Link>
+            <Link to={`/user/edit/${id}`}>Edit Profile</Link>
             {loggedIn ? (
                 <div>
                 <img src={user.photo} alt="profile-pic" />
