@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { editSingleUser } from "./userSlice";
 import { Link } from "react-router";
+import "./edit-profile.css";
 
 const EditUser = () => {
     const dispatch = useDispatch();
@@ -25,26 +26,26 @@ const EditUser = () => {
 
     return (
         <div className="edit-user-container">
-            <header>
+            <div className="home-link">
                 <Link to="/home">Home</Link>
-            </header>
+            </div>
+            <h1 className="form-header">Edit Your Profile</h1>
             <div className="edit-user-form">
-                <h1>Edit Your Profile</h1>
-                <form onSubmit={handleSubmit}>
+                <form onSubmit={handleSubmit} className="edit-user-form">
                     <div>
-                        <label htmlFor="name">Name: </label>
-                        <input name="name" value={name} onChange={(e) => setName(e.target.value)} />
+                        <label htmlFor="name" className="label">Name: </label>
+                        <input className="input" name="name" value={name} onChange={(e) => setName(e.target.value)} />
                     </div>
                     <div>
-                        <label htmlFor="password">Password: </label>
-                        <input name="password" onChange={(e) => setPassword(e.target.value)} />
+                        <label htmlFor="password" className="label">Password: </label>
+                        <input className="input" name="password" onChange={(e) => setPassword(e.target.value)} />
                     </div>
                     <div>
-                        <label htmlFor="photo">Photo: </label>
-                        <input name="photo" value={photo} onChange={(e) => setPhoto(e.target.value)} />
+                        <label htmlFor="photo" className="label">Photo: </label>
+                        <input className="input" name="photo" value={photo} onChange={(e) => setPhoto(e.target.value)} />
                     </div>
-                    <div>
-                        <button type="submit">Submit Changes</button>
+                    <div className="button-container">
+                        <button className="submit-button" type="submit">Submit Changes</button>
                     </div>
                 </form>
             </div>

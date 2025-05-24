@@ -2,6 +2,7 @@ import React from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { authenticate } from "../../app/store";
 import { Link, useNavigate } from "react-router";
+import "./auth.css";
 
 const AuthForm = ( { name, displayName }) => {
     const { error } = useSelector(state => state.auth);
@@ -19,19 +20,19 @@ const AuthForm = ( { name, displayName }) => {
 
     return (
         <div className="auth-container">
-            <div><Link to={"/home"}>Home</Link></div>
-            <form onSubmit={handleSubmit} name={name}>
-                <h1>{displayName}</h1>
+            <div className="home-link"><Link to={"/home"}>Home</Link></div>
+            <h1 className="display-name">{displayName}</h1>
+            <form onSubmit={handleSubmit} name={name} className="auth-form">
                 <div className="form-components">
-                    <label htmlFor="username">Name: </label>
-                    <input name="username" type="text" />
+                    <label htmlFor="username" className="label">Name: </label>
+                    <input name="username" type="text" className="input" />
                 </div>
                 <div className="form-components">
-                    <label htmlFor="password">Password: </label>
-                    <input name="password" type="password" />
+                    <label htmlFor="password" className="label">Password: </label>
+                    <input name="password" type="password" className="input" />
                 </div>
-                <div className="submit-button">
-                    <button type="submit">{displayName}</button>
+                <div className="button-container">
+                    <button type="submit" className="submit-button">{displayName}</button>
                 </div>
                 {error && <div>{error}</div>}
             </form>

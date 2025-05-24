@@ -3,6 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { Link, useParams } from "react-router-dom";
 import { fetchSingleUser, removeVerseFromFavorites } from "./userSlice";
 import EditUser from "./EditProfile";
+import "./user.css";
 
 
 const User = () => {
@@ -19,15 +20,17 @@ const User = () => {
 
     return (
         <div className="user-container">
+            <div className="profile-links">
             <Link to={"/home"}>Home</Link>
             <Link to={`/user/edit/${id}`}>Edit Profile</Link>
+            </div>
             {loggedIn ? (
-                <div>
-                <img src={user.photo} alt="profile-pic" />
-                <h2>{user.name}</h2>
-                <ul>
+                <div className="profile-container">
+                <img className="profile-pic" src={user.photo} alt="profile-pic" />
+                <h2 className="username">Hello, {user.name}!</h2>
+                <ul className="favorites-list">
                     {user.favorites && user.favorites.map((fav, index) => (
-                        <li key={index}>{fav} <button onClick={() => dispatch(removeVerseFromFavorites({ id: user.id, verse: fav }))}>Delete</button></li>
+                        <li key={index} className="favorite-item">{fav} <button className="delete-button" onClick={() => dispatch(removeVerseFromFavorites({ id: user.id, verse: fav }))}>| Delete |</button></li>
                     ))}
                 </ul>
             </div>
