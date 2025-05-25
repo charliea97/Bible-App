@@ -12,6 +12,12 @@
     font-size: 20px;
 }
 
+.home-link a:hover {
+    cursor: pointer;
+    color: rgb(235, 207, 53);
+    text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
+}
+
 .form-header {
     color: white;
     text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
@@ -42,4 +48,30 @@
  
  .submit-button:hover {
      cursor: pointer;
- }
+}
+
+@media (max-width: 480px) {
+    .edit-user-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .home-link {
+        margin-top: 20px;
+    }
+
+    .home-link a {
+        text-decoration: none;
+        color: white;
+        text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
+        font-size: 20px;
+    }
+
+    .form-header {
+        color: white;
+        text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
+        font-size: 30px;
+    }
+}

@@ -27,7 +27,7 @@ const User = () => {
             {loggedIn ? (
                 <div className="profile-container">
                 <img className="profile-pic" src={user.photo} alt="profile-pic" />
-                <h2 className="username">Hello, {user.name}!</h2>
+                <h2 className="username">The Lord Be With You, {user.name}</h2>
                 <ul className="favorites-list">
                     {user.favorites && user.favorites.map((fav, index) => (
                         <li key={index} className="favorite-item">{fav} <button className="delete-button" onClick={() => dispatch(removeVerseFromFavorites({ id: user.id, verse: fav }))}>| Delete |</button></li>

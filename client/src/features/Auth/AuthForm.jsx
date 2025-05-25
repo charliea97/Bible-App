@@ -14,6 +14,12 @@ const AuthForm = ( { name, displayName }) => {
         const formName = e.target.name;
         const username = e.target.username.value;
         const password = e.target.password.value;
+
+        if (!username || !password) {
+            alert("Please provide a vald username and/or password");
+            return;
+        }
+
         dispatch(authenticate({ name: username, password, method: formName }));
         navigate("/home");
     };
@@ -34,7 +40,7 @@ const AuthForm = ( { name, displayName }) => {
                 <div className="button-container">
                     <button type="submit" className="submit-button">{displayName}</button>
                 </div>
-                {error && <div>{error}</div>}
+                {error && <div className="error-div">{error}: Please enter valid credentials</div>}
             </form>
         </div>
     )

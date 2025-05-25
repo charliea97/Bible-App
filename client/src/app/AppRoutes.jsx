@@ -6,6 +6,7 @@ import Home from "../features/Home/Home";
 import User from "../features/User/User";
 import AuthForm from "../features/Auth/AuthForm";
 import EditUser from "../features/User/EditProfile";
+import "./route.css";
 
 const AppRoutes = () => {
     const dispatch = useDispatch();
