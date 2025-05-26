@@ -5,6 +5,11 @@
     justify-content: center;
 }
 
+.home-link {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
 .home-link a {
     text-decoration: none;
     color: white;
@@ -23,6 +28,7 @@
     color: white;
     text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
     font-size: 50px;
+    margin-bottom: 20px;
 }
 
 .label {
@@ -62,6 +68,13 @@
 }
 
 @media (max-width: 480px) {
+    .auth-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
     .display-name {
         color: white;
         text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);

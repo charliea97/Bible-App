@@ -3,6 +3,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-evenly;
+    margin-top: 20px;
     margin-bottom: 75px;
 }
 
@@ -31,16 +32,19 @@
     height: 250px;
     border: 2px solid black;
     border-radius: 50%;
+    margin-bottom: 10px;
 }
 
 .username {
     color: white;
     text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.9);
     font-size: 50px;
+    margin-bottom: 20px;
 }
 
 .favorites-list {
     list-style:upper-roman;
+    width: 90vw;
 }
 
 .favorite-item {

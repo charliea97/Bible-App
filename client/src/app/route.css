@@ -1,6 +1,17 @@
+.route-container {
+    width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
 @media (max-width: 480px) {
     .route-container {
-        height: 100vh;
-        width: 100vw;
+        width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
     }
 }
