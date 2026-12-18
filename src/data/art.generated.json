@@ -1,0 +1,335 @@
+[
+  {
+    "id": "creation-of-light",
+    "file": "/art/creation-of-light.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Creation_of_Light_(89392244).jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2414,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQAAW55U5rqYRpSPEAngAP5JvqUm7M1Pt+vssNHOIZJdGJ656klDXjTmPzOxRZcuhFx8dQZ53qvtnRBd+tUxkF0qMLtV5UCXIW7gAAA="
+  },
+  {
+    "id": "creation-of-adam",
+    "file": "/art/creation-of-adam.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 871,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAcAA4BaJYgCdAYtzdyZrp2diAD+t2HUXTVfsPUVDzbhKNCDcC0xutffi9XBNe/Nnk+yJus/ce3Sx+0bwtC04kRuRMjCaTbD4RPSAAA="
+  },
+  {
+    "id": "garden-of-eden",
+    "file": "/art/garden-of-eden.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1388,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoQAAwAA4BaJQBOgB9o0YAgAP7tDVK2nxsUMHZ6zxhiHjziGFXA9RdEh0R+xTKmPMOah/YcFP5siySZoDeza2x63EyDoAAA"
+  },
+  {
+    "id": "noah-dove",
+    "file": "/art/noah-dove.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2393,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQAAV4K2VpviQ6EAAP7IxTPLmxUPcteXwLC/9mgq/82CjITbe+BuyqJp57QUR0NTM+6e01DpDjIUdxCBzERNbS9S+IAA"
+  },
+  {
+    "id": "jacobs-dream",
+    "file": "/art/jacobs-dream.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Study_for_%22Jacob%27s_Dream%22_-_Walters_371319.jpg",
+    "license": "Public domain",
+    "width": 1396,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JZwAARKqZtMpflH15sAAA+errdpGWnCP/zwg1yB01JqYrzOuG56g9ddw6+AjI62rqd42P4XuqdqZBvnvbsydKAAA="
+  },
+  {
+    "id": "red-sea",
+    "file": "/art/red-sea.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:037.The_Egyptians_Drown_in_the_Sea.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1538,
+    "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAA0AA4BaJaQAAxXeagpauAAA+NF3hnZoO34hhbvhw7D6lGGWox9Ab3G2AfdgAAA="
+  },
+  {
+    "id": "moses-sinai",
+    "file": "/art/moses-sinai.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:039.Moses_Comes_Down_from_Mount_Sinai.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2439,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQAAQfNq6LRQ0M+GkRYAAPt0lq4dBZD0ZOiSJW28mIy1gLRsB4QqgHnKusvv83Qcs+UsXAqDnI3ioIEza0phl8ZsgAAA"
+  },
+  {
+    "id": "ruth-naomi",
+    "file": "/art/ruth-naomi.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Nelson_O%27Neil_(1817-80)_-_Naomi_with_her_Daughters-in-Law_-_RCIN_403650_-_Royal_Collection.jpg",
+    "license": "Public domain",
+    "width": 1186,
+    "height": 1650,
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoQABYAPu1kqU2ppaOiMAgBMB2JZgCdMoMjb0hNyJcIx13PtGY0OBp8QAD+UOrk96/VfQLnIVeLLmBQUu3CCic1k4CXIDP1zBrasGclni+jYKvT8puGGIdB9S66s8dTAHUZjjbZtpNEh0OoY3NUEvF37T9AWrDSOQ8eOqOvZZUFUDOBJHSyVuyhWQ8AAA=="
+  },
+  {
+    "id": "david-goliath",
+    "file": "/art/david-goliath.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_slays_Goliath.jpg",
+    "license": "Public domain",
+    "width": 1101,
+    "height": 913,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAA0AA4BaJaQAD4qP9NDcqLyAAP7n/rNUKhlbquiXEvvAM48+Iih2iQP60I+2F683clXcogH2WALKLbOAY+dFlk77pxB8suw9HTSGNyMArJz5SBINUkMAAAA="
+  },
+  {
+    "id": "elijah-chariot",
+    "file": "/art/elijah-chariot.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2444,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoQABQAPu1iqU2ppaQiMAgBMB2JaQAATF9O72wlKOwCVgAA9TNVWWUbZYu2pwvXBaSMhG768Sr/AZPJXTR/YrO7iZlmBZ4aJiQrBjjOKOyIIAAA"
+  },
+  {
+    "id": "job-friends",
+    "file": "/art/job-friends.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:119.Job_Speaks_with_His_Friends.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2375,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JaQAAVELntsO3TV5rAAD+kXQr5AYi67CIfQV1Up2bjqNzqIUw/j9Dq7/4EEWM/fkTzDb3+fpUOO7TtEwXgAAA"
+  },
+  {
+    "id": "isaiah",
+    "file": "/art/isaiah.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:120.The_Prophet_Isaiah.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoQABQAPu1iqU2ppaQiMAgBMB2JaQAAXJe4hQJvuWcR4gUIAAD+WV0zTWVrfAJ15x0+WkVQfYF0zSsHRiUGnuy4rj/G1bKCUjm1yqgarLQAAA=="
+  },
+  {
+    "id": "daniel-lions",
+    "file": "/art/daniel-lions.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1299,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAsAA4BaJaACdAELz+kl/TUAAP71gm1PyaTtAlSJC18ltdroAaDjVpY0hUw2A7Mc122+YxX4UNowwCKp/a0bKFdCp839MSCRa4AA"
+  },
+  {
+    "id": "jonah",
+    "file": "/art/jonah.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2403,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoQABQAPu1mqk2ppaQiMAgBMB2JaQAALXogdGiamkAA+aaAVAeWRo5BqlpVk5B4c1C2dkriWO0JFPRp2yz2J2XFjBsAAA=="
+  },
+  {
+    "id": "good-shepherd",
+    "file": "/art/good-shepherd.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bernhard_Plockhorst_-_Good_Shephard.jpg",
+    "license": "Public domain",
+    "width": 1156,
+    "height": 1700,
+    "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTRAwAzeWPNOdgUPTOfAAP3ikcbZya+Z0gnDYzY0ugOZphrsbHmoNOijJgLnw0hT3B4YbbTzSyW65W8zcF5frzi9IVbYnzJub4/NjSgkrIRQbUpBOzCREPCoQRWAaLWM+FQ/JjdwZF7HQUj5XCY2incCAZU4WglKmvtG40mQjAoCYjmwAA=="
+  },
+  {
+    "id": "cross-mountains",
+    "file": "/art/cross-mountains.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Cross_in_the_Mountains_(Tetschen_Altar)_-_WGA08237.jpg",
+    "license": "Public domain",
+    "width": 1200,
+    "height": 1281,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JYwAAYfpalB3U3rAA9rCtfZzMDHKg2DGYaiqwt+OJCl0HAhovz/u51HWLssztLJe+151/WaW2Mu2k0cSsCC+2WEAcXfChY3LRCt4JN4ZvAAAA"
+  },
+  {
+    "id": "morning-riesengebirge",
+    "file": "/art/morning-riesengebirge.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_Morgen_im_Riesengebirge.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1266,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJaACdAEOq7+AAAD+t3O1hx8ra6nAaVKlGCnCQfHl7HFRlYKp8hdLZBeuGknPXWZu+7IHXbKxgSAAAAA="
+  },
+  {
+    "id": "annunciation",
+    "file": "/art/annunciation.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Anunciaci%C3%B3n,_by_Fra_Angelico,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1895,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQABAAA4BaJagCdADCR6YAAAD+hRn6C6wCMqb/ZfG5M271RcEmIHgUoyFh6gDVyTeAm8grsbgbzw/x7scRcgIKvxhNgZp7WWTdOAAA"
+  },
+  {
+    "id": "adoration-shepherds",
+    "file": "/art/adoration-shepherds.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1577,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAA0AA4BaJQBOj+ADA3tohUAA/vd89csU9R49aNdFjT8vr8lXdgWKQ8lS/pEievJF+wCPU7Uskni5E28fOSK21ECgAA=="
+  },
+  {
+    "id": "sermon-mount",
+    "file": "/art/sermon-mount.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Bloch_-_The_Sermon_on_the_Mount.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2095,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JYwC7ACHufcEawHs1TayAAP7F/fMngh3CMV1qed7s91hufgJGBaqoSpOTvx0VqziPlKhcAqnsNzLeyl/DDzhT+dlM9IbQJj3M5zI3RrgB1T/CkRgAAA=="
+  },
+  {
+    "id": "storm-galilee",
+    "file": "/art/storm-galilee.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2386,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JQBdgBFFCCrb8bVDYAP7c77nZaSY0ngUuTsZshSz9Xk9+/peYRuwLLESQsxutoVN/+jq05AvPmmoxrLNgHyXKpoq+sXscDANhVrVLEGgAAA=="
+  },
+  {
+    "id": "walking-water",
+    "file": "/art/walking-water.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Po_vodam_1888.jpg",
+    "license": "Public domain",
+    "width": 1200,
+    "height": 2011,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoQABsAPu1qrU8ppiQiMAgBMB2JYwC/OGlbY/m5cS+RAMAA/vt58ceMGeP8earxnqVezLqX4M31Dc5s2WdJ2O/U0ofQJutkLpwvM+cyRyXWortBU7rFZtA9VRw8qb95EABk6gdsfUwHJ06JOgAAAA=="
+  },
+  {
+    "id": "prodigal-son",
+    "file": "/art/prodigal-son.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2505,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQABUAPu1iqk4ppaQiMAgBMB2JaACsACHe3Rr5aVFcidKsAP7w1zUDrCPRdWU3jSDSIRbgxwh4ua+m4dLfg7Fc545CPUd93w6aCkJkdEbfnVH2rhHN+N9PX06l+NidYwv2AAAA"
+  },
+  {
+    "id": "raising-lazarus",
+    "file": "/art/raising-lazarus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo,_The_Raising_of_Lazarus.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2548,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBOgZYAscbYprPf/M1wQAP7p16M5Ms55xixBO/MMJR8GfkLXx1PD7YF7Z2STeygDxwrxiND2olxRPEymCCWe3z21mah26JW6kts5NoV9HqFMHAAAAA=="
+  },
+  {
+    "id": "last-supper",
+    "file": "/art/last-supper.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1044,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAkAA4BaJQBOgBngJOGiAAD+3Ou2sFWLCYipzOnkdsAG6Qq935P4cBu2wbY5cOtSvs4g+fM8HMS3avE5RqdgAAA="
+  },
+  {
+    "id": "gethsemane",
+    "file": "/art/gethsemane.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Gethsemane.jpg",
+    "license": "Public domain",
+    "width": 1000,
+    "height": 1400,
+    "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JbAC7ACHfjQSV7xr7RyIAAP70JOofrFKp+hYCBlbLMwtqh9drRFqXKLf5maEn8D3hbfK0qsArUKHVO2GvV26hUNQkPL3kzAFyYfJGiRbJdOjaByUPFwMNInw7WcNtbdsCbOZDel7gjQpJTe6/GbyrlS/QN4TFJV67zgGCly7aGhRsnkqOXLYk7yzh0AXwAAA="
+  },
+  {
+    "id": "christ-crucified",
+    "file": "/art/christ-crucified.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2863,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC06BuwrkmTUFwz6gAA/tz+DT0UL0SELWGVMe1bxgrbFCCe0aQsNQ3k1jJ7yKo12omR6Ua6DHIw2TiHetyGaUvkE3wAb4d8gwyWqYQq3fwrocsS4m8wUZoEooAA"
+  },
+  {
+    "id": "resurrection",
+    "file": "/art/resurrection.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_The_Resurrection.jpg",
+    "license": "Public domain",
+    "width": 1000,
+    "height": 1400,
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JQBYd5YMMEz8IkvXsyZDuB32+AAD+40qCM7rCh9wT5Gu4sA18SdqtUaHBjxdlpsXJ4efM057pQ1XAhSz8JpPkg31Il4qEOGsjHAJza/FfY5vB75gURDuw8/5X8W8F371Xl+tgrFRWNq6oGZdc62+DED/HuY/ROHjKtR8lbvfI1KhGL3P6FIKAAAA="
+  },
+  {
+    "id": "noli-me-tangere",
+    "file": "/art/noli-me-tangere.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelico,_noli_me_tangere.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2510,
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdABoecK7vzkYfW2GWJAD+yp5J7keGwE6O8PS0UfAudWOw/pXFq2zcZaJ1bV4PcdQJg/FtyRTZMZ6yUD9VgaOHwhExjvdWyLY1lrKCyMFTIAperfDhcgKXlJPOS60AZ5DfqnIkOtPTFq4UHGXW205XKwQeHpKQgAAA"
+  },
+  {
+    "id": "emmaus",
+    "file": "/art/emmaus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supper_at_Emmaus-Caravaggio_(1606).jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1542,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAA0AA4BaJZQC7AEPhrKBDIcgAP72kDfa+KjG4ADEc43wrEyallCUsb7NEWP7YvXUAP46ovshFovhH0zdKuTVo5mBEItQgQAAAA=="
+  },
+  {
+    "id": "thomas",
+    "file": "/art/thomas.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_ungl%C3%A4ubige_Thomas_-_Michelangelo_Merisi,_named_Caravaggio.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1425,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJZgCdAYtBgdHXTHCQAD+8aimMIxIKR0Vig4oPfN9We1LzD6Rk6nYssMfmHebR69WQJg3WQgGWckcBZfyQFiuhjqsvNJihm1wy+Md3IbwAA=="
+  },
+  {
+    "id": "damascus",
+    "file": "/art/damascus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2523,
+    "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdMoFWAEeB7wEHCLCuj7BWjOmoP2AA/u+Qznr5wiIy7t59dbCOWh1rkK6pTbZJN75uQQ45FPP2bYwm/8n0a58pEzlLXwgBZn1czl6/AICSdNC0ZOmtSc+IZEum0Tro32tdyn+DPa0F2y/mHXtgQlpJgU3k7XgVMYNs79SkuKdTcpkAFcYOWNNrK0G6l90K4AAA"
+  },
+  {
+    "id": "pentecost",
+    "file": "/art/pentecost.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+    "license": "Public domain",
+    "width": 1365,
+    "height": 2964,
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBQCdASoQACMAPt1cpE2opSOiNUgBEBuJQBOkJ3CGPcRiaobL60CURD1B6pyM+V2AAP65+HvqeHQLYr9MJJ/dFK62JYwFRyUgfPLoCBDglM6JaQJYhXM18WhliUn+HJIzgViLtk3KSehuYG9YazHUSfDUqE6jAkSvo9tlBcclWpAaMhrNzyyz70CGe817sL1vwLKUrvAFtvAygnCpSeUlQXh0iXTz6WpqeZR8pQfEMgAA"
+  },
+  {
+    "id": "paul-writing",
+    "file": "/art/paul-writing.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1412,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJYgCdAEPC36X1FgA/vd9iBWVrmlHa0XQxEEUOtaUuhywADjdpbP2yUxI2QTiELJTovNds5Q0KsDh1QAAAA=="
+  },
+  {
+    "id": "light-of-world",
+    "file": "/art/light-of-world.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hunt-light-of-the-world.jpeg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 3810,
+    "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQACAAPu1iqU2ppaOiMAgBMB2JQBOgBH5qgVqKZHjue4YKfIAA9rCj4r/kPANrJQcW366WkvGZYYDHTcDd8oWE20EX/FGMSo7gLExGPGivO+CgbpuQfqZUzDhs0YlP5qCCiByXCRP/fIVqaZTGRnLU43+d2E46E4h1mYgAks6gBNHrqzwxiW4UuUZ13bVWKsinjkFor4msAAAA"
+  },
+  {
+    "id": "john-patmos",
+    "file": "/art/john-patmos.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johannes_op_Patmos_Saint_John_on_Patmos_Berlin,_Staatlichen_Museen_zu_Berlin,_Gemaldegalerie_HR.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2886,
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCw7B4N1c73hxoF59ogAADKvcwVoQgSB+hRlNCCMV0YD/Tv6zOvPMhyFKbnfFEoc09ezprOFef8yzObAxn/zh46N/O2ZsQ1ZQd2uCk+zEjDP7zKGhWCtzMyS4hvfpP595uk/nnwWj0gXGfEpRCI2AA="
+  },
+  {
+    "id": "plains-of-heaven",
+    "file": "/art/plains-of-heaven.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1230,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAoAA4BaJYwAAgWC6roNwAD+tf2mRBW+QLMHaXr2OlOQoKvJgiNtgORx6Yw015wsOzjRV8RunCAA"
+  }
+]
